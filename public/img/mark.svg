@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+<defs>
+  <clipPath id="mS"><path d="M120.00,350.00 L53.66,325.67 L-67.75,367.47 L79.65,549.49 L145.78,439.43 Z"/></clipPath>
+  <mask id="mT" maskUnits="userSpaceOnUse" x="-100" y="-100" width="712" height="712">
+    <rect x="-100" y="-100" width="712" height="712" fill="#fff"/>
+    <path d="M100,142 Q256,176 412,142 L402,180 Q256,204 110,180 Z M120,196 L392,196 L388,218 L124,218 Z M106,258 L406,258 L406,280 L106,280 Z M244,218 L268,218 L268,258 L244,258 Z M152,218 L176,218 L180,404 L146,404 Z M336,218 L360,218 L366,404 L332,404 Z" fill="#000"/>
+    <path d="M120.00,350.00 L53.66,325.67 L-67.75,367.47 L79.65,549.49 L145.78,439.43 Z" fill="none" stroke="#000" stroke-width="12" stroke-linejoin="miter"/>
+    <path d="M120.00,350.00 L53.66,325.67 L-67.75,367.47 L79.65,549.49 L145.78,439.43 Z" fill="#000"/>
+  </mask>
+</defs>
+
+<g fill="#D9553C">
+  <g mask="url(#mT)"><circle cx="256" cy="256" r="214"/></g>
+  <g transform="translate(-8 9)"><g clip-path="url(#mS)"><circle cx="256" cy="256" r="214"/></g></g>
+</g>
+</svg>

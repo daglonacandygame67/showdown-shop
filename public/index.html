@@ -4,137 +4,181 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Shop - Showdown SMP</title>
-  <meta name="description" content="Small digital extras from Showdown SMP: signed notes, city signs, character cards and more, from $1.">
-  <meta name="theme-color" content="#1b1917">
-  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <meta name="description" content="Put your name in the game. Signs, NPC names, signed character cards and Short shout-outs from Showdown SMP, $1 to $3.">
+  <meta name="theme-color" content="#1C2133">
+  <link rel="icon" href="/img/mark.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&family=Barlow+Semi+Condensed:wght@600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho+B1:wght@600;700;800&family=Nunito+Sans:opsz,wght@6..12,400;6..12,600;6..12,700&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="/img/hero.webp" type="image/webp">
   <link rel="stylesheet" href="/styles.css">
+  <script src="/boot.js"></script>
   <script type="module" src="/app.js"></script>
 </head>
 <body id="top">
   <a class="skip" href="#items">Skip to items</a>
 
-  <header class="topbar">
+  <header class="topbar" id="topbar">
     <div class="wrap topbar-inner">
-      <a class="brand" href="/" aria-label="Showdown SMP shop home">
-        <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><rect x="1" y="1" width="30" height="30" rx="8" fill="#EE5A3C"/><path d="M10 21.5c1.4 1.3 3.4 2 5.9 2 3.6 0 6.1-1.8 6.1-4.6 0-2.5-1.7-3.6-5-4.3l-1.6-.3c-1.7-.4-2.4-.9-2.4-1.8 0-1.1 1.1-1.8 2.8-1.8 1.6 0 3 .6 4 1.6l2-2.4c-1.4-1.3-3.4-2-6-2-3.4 0-5.9 1.9-5.9 4.6 0 2.4 1.6 3.6 4.8 4.3l1.6.3c1.9.4 2.6.9 2.6 1.9 0 1.1-1.2 1.9-3 1.9-1.9 0-3.4-.7-4.5-1.9L10 21.5z" fill="#1b1917"/></svg>
-        <span class="brand-text">Showdown SMP <span class="brand-sub">Shop</span></span>
+      <a class="brand" href="/" aria-label="Showdown SMP shop, home">
+        <img src="/img/logo.svg" width="186" height="30" alt="">
+        <span class="brand-sep" aria-hidden="true"></span>
+        <span class="brand-tag">Shop</span>
       </a>
       <nav class="nav" aria-label="Main">
         <a href="#items">Items</a>
+        <a href="#cast">Characters</a>
         <a href="#how">How it works</a>
         <a href="#faq">FAQ</a>
-        <a class="btn btn-ghost btn-sm" href="https://discord.gg/Ws2W9pazNT" target="_blank" rel="noopener">Discord</a>
+        <a class="btn btn-sm btn-ivory" href="https://discord.gg/Ws2W9pazNT" target="_blank" rel="noopener">Discord</a>
       </nav>
     </div>
   </header>
 
   <main>
-    <section class="hero">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-bg" aria-hidden="true">
+        <img id="hero-img" src="/img/hero.webp" width="1920" height="1080" alt="" fetchpriority="high">
+      </div>
+      <div class="motes" id="motes" aria-hidden="true"></div>
+      <img class="hero-cloud hero-cloud-a" src="/img/cloud.svg" width="320" height="140" alt="" aria-hidden="true">
+      <img class="hero-cloud hero-cloud-b" src="/img/cloud.svg" width="320" height="140" alt="" aria-hidden="true">
+
+      <div class="hero-char" aria-hidden="true">
+        <div class="halo"><i></i><i></i><i></i></div>
+        <img id="hero-char" src="/img/char_ikazuchi.webp" width="462" height="820" alt="">
+      </div>
+
       <div class="wrap hero-inner">
         <div class="hero-copy">
-          <p class="eyebrow">Digital extras</p>
-          <h1>Little extras from Showdown SMP.</h1>
-          <p class="lead">A signed note, your words on a sign in the city, a character card with your name on it. Every item is digital and costs $1 to $3. Nothing is shipped.</p>
+          <p class="hero-kicker"><span>Showdown SMP</span><img src="/img/ornament.svg" width="130" height="14" alt=""></p>
+          <h1 id="hero-title">Put your name<br>in the game</h1>
+          <p class="lead">Signs in town, NPC names, signed character cards and shout-outs in our Shorts. $1 to $3 each. Nothing gets mailed, and nothing gives you powers. It just looks really good.</p>
           <div class="hero-actions">
-            <a class="btn btn-primary" href="#items">See the items</a>
+            <a class="btn btn-ivory" href="#items">See the items</a>
             <a class="btn btn-ghost" href="#how">How it works</a>
           </div>
           <ul class="hero-facts" aria-label="Quick facts">
-            <li><strong>$1-$3</strong><span>per item</span></li>
-            <li><strong>1-3 days</strong><span>for most items</span></li>
-            <li><strong>No card details</strong><span>on this site</span></li>
+            <li><b>$1-$3</b><span>per item</span></li>
+            <li><b>1-3 days</b><span>for most items</span></li>
+            <li><b>No card details</b><span>on this site</span></li>
           </ul>
         </div>
+      </div>
+      <a class="scroll-cue" href="#items" aria-label="Scroll to the items"><span></span></a>
+    </section>
 
-        <figure class="hero-sample" aria-label="Example of a signed character card">
-          <div class="sample-card">
-            <div class="sample-top">
-              <span class="sample-tag">Character card</span>
-              <span class="sample-no">No. 03</span>
-            </div>
-            <div class="sample-art" aria-hidden="true">
-              <svg viewBox="0 0 200 150">
-                <defs>
-                  <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
-                    <stop offset="0" stop-color="#3a2a26"/>
-                    <stop offset="1" stop-color="#241d1b"/>
-                  </linearGradient>
-                </defs>
-                <rect width="200" height="150" fill="url(#sky)"/>
-                <circle cx="146" cy="44" r="20" fill="#EE5A3C" opacity=".9"/>
-                <path d="M0 118 L38 92 L64 106 L104 78 L140 102 L172 88 L200 100 L200 150 L0 150Z" fill="#1a1514"/>
-                <g fill="#EE5A3C">
-                  <rect x="58" y="70" width="64" height="7" rx="1.5"/>
-                  <rect x="52" y="63" width="76" height="6" rx="1.5"/>
-                  <rect x="66" y="77" width="6" height="45"/>
-                  <rect x="108" y="77" width="6" height="45"/>
-                  <rect x="64" y="88" width="52" height="4"/>
-                </g>
-                <path d="M0 132 H200 V150 H0Z" fill="#141010"/>
-              </svg>
-            </div>
-            <div class="sample-body">
-              <p class="sample-name">Tsune</p>
-              <p class="sample-role">Shrine keeper</p>
-              <p class="sample-for">For <span>Steve_2014</span></p>
-            </div>
-            <div class="sample-sign" aria-hidden="true">
-              <svg viewBox="0 0 120 34"><path d="M4 24c6-14 12-18 14-12s-6 14-2 13 10-17 16-16-3 13 2 12 8-9 12-9-1 8 3 8 7-6 11-6 2 5 6 5 9-4 14-6M80 10c8 1 20 0 34-3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-            </div>
+    <section id="items" class="section section-ivory" aria-labelledby="items-title">
+      <div class="wrap">
+        <header class="section-head reveal">
+          <p class="jp" aria-hidden="true">品揃え</p>
+          <h2 id="items-title">The items</h2>
+          <img class="orn" src="/img/ornament.svg" width="260" height="28" alt="">
+          <p>Pick one and press <b>I'm interested</b>. You don't pay anything here. The owner messages you on Discord first.</p>
+        </header>
+        <div class="grid" id="product-grid">
+          <noscript><p>This page needs JavaScript to show the items. You can also ask on our Discord.</p></noscript>
+        </div>
+      </div>
+    </section>
+
+    <section id="cast" class="section section-navy cast" aria-labelledby="cast-title">
+      <img class="cast-cloud" src="/img/cloud.svg" width="320" height="140" alt="" aria-hidden="true">
+      <div class="wrap">
+        <header class="section-head reveal">
+          <p class="jp" aria-hidden="true">登場人物</p>
+          <h2 id="cast-title">Pick your card</h2>
+          <img class="orn" src="/img/ornament.svg" width="260" height="28" alt="">
+          <p>Every signed character card has one of these nine on it, plus your Minecraft name.</p>
+        </header>
+
+        <div class="stage reveal" id="stage">
+          <div class="stage-art">
+            <div class="stage-rings" aria-hidden="true"><i></i><i></i><i></i></div>
+            <img class="stage-emblem" id="stage-emblem" src="/img/emblem_ikazuchi.webp" width="96" height="96" alt="">
+            <img class="stage-img" id="stage-img" src="/img/char_ikazuchi.webp" width="462" height="820" alt="">
           </div>
-          <figcaption>Example card. Yours has your own name on it.</figcaption>
-        </figure>
+          <div class="stage-info" aria-live="polite">
+            <p class="stage-no" id="stage-no">No. 01</p>
+            <h3 class="stage-name" id="stage-name">Ikazuchi</h3>
+            <p class="stage-title" id="stage-title">the Thunder Drummer</p>
+            <dl class="stage-meta">
+              <div><dt>Weapon</dt><dd id="stage-weapon">Raiko Drumsticks</dd></div>
+              <div><dt>On a card</dt><dd>$2, signed by hand</dd></div>
+            </dl>
+            <button class="btn btn-ivory" type="button" id="stage-buy">Get this card</button>
+          </div>
+          <div class="stage-nav">
+            <button class="arrow" type="button" id="cast-prev" aria-label="Previous character"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></button>
+            <div class="thumbs" id="thumbs" role="tablist" aria-label="Characters"></div>
+            <button class="arrow" type="button" id="cast-next" aria-label="Next character"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></button>
+          </div>
+        </div>
       </div>
     </section>
 
-    <section id="items" class="section">
+    <section class="section section-ivory places" aria-labelledby="places-title">
       <div class="wrap">
-        <div class="section-head">
-          <h2>Items</h2>
-          <p>Pick something and press <em>I'm interested</em>. You only pay after the owner talks to you.</p>
-        </div>
-        <div class="grid" id="product-grid" aria-live="polite">
-          <noscript><p class="muted">This page needs JavaScript to show the items. You can also ask on our Discord.</p></noscript>
+        <header class="section-head reveal">
+          <p class="jp" aria-hidden="true">名所</p>
+          <h2 id="places-title">Real spots, real server</h2>
+          <img class="orn" src="/img/ornament.svg" width="260" height="28" alt="">
+          <p>Your sign goes up where people actually walk past. Your NPC stands in a real shop. You get a screenshot so you can show your friends.</p>
+        </header>
+        <div class="gallery">
+          <figure class="shot shot-big reveal">
+            <div class="frame"><img class="para" src="/img/pavilion.webp" width="1100" height="619" alt="The airport tower and the waystation on Showdown SMP" loading="lazy" decoding="async"></div>
+            <figcaption>The tower and the waystation</figcaption>
+          </figure>
+          <figure class="shot reveal">
+            <div class="frame"><img class="para" src="/img/dutyfree.webp" width="1100" height="619" alt="The duty free shop inside the airport" loading="lazy" decoding="async"></div>
+            <figcaption>Duty free, where NPCs work</figcaption>
+          </figure>
+          <figure class="shot reveal">
+            <div class="frame"><img class="para" src="/img/hall.webp" width="1100" height="619" alt="The main hall seen from the upper gallery" loading="lazy" decoding="async"></div>
+            <figcaption>The main hall</figcaption>
+          </figure>
         </div>
       </div>
     </section>
 
-    <section id="how" class="section section-alt">
+    <section id="how" class="section section-paper" aria-labelledby="how-title">
       <div class="wrap">
-        <div class="section-head">
-          <h2>How it works</h2>
-          <p>No account, no checkout. Just a quick chat on Discord.</p>
-        </div>
+        <header class="section-head reveal">
+          <p class="jp" aria-hidden="true">流れ</p>
+          <h2 id="how-title">How it works</h2>
+          <img class="orn" src="/img/ornament.svg" width="260" height="28" alt="">
+          <p>No account and no checkout. Just a quick chat on Discord.</p>
+        </header>
         <ol class="steps">
-          <li>
-            <span class="step-no">1</span>
+          <li class="reveal">
+            <span class="step-no" aria-hidden="true">I</span>
             <h3>Tell us what you want</h3>
-            <p>Press <em>I'm interested</em> and fill in your Minecraft and Discord names.</p>
+            <p>Press <b>I'm interested</b> and type your Minecraft and Discord names.</p>
           </li>
-          <li>
-            <span class="step-no">2</span>
+          <li class="reveal">
+            <span class="step-no" aria-hidden="true">II</span>
             <h3>Get a message on Discord</h3>
-            <p>The owner gets a ping and messages you with how to pay. Make sure you are in our Discord server.</p>
+            <p>The owner gets a ping and messages you with how to pay. You need to be in our Discord for this part.</p>
           </li>
-          <li>
-            <span class="step-no">3</span>
+          <li class="reveal">
+            <span class="step-no" aria-hidden="true">III</span>
             <h3>Get your item</h3>
-            <p>Once it is paid, your item is made and sent to you on Discord, or put into the game.</p>
+            <p>Once it's paid, your item is made and sent to you on Discord, or put into the game.</p>
           </li>
         </ol>
       </div>
     </section>
 
-    <section id="faq" class="section">
+    <section id="faq" class="section section-navy" aria-labelledby="faq-title">
       <div class="wrap faq-wrap">
-        <div class="section-head">
-          <h2>Questions</h2>
-          <p>Something not here? Ask in the Discord.</p>
-        </div>
-        <div class="faq">
+        <header class="section-head reveal">
+          <p class="jp" aria-hidden="true">質問</p>
+          <h2 id="faq-title">Questions</h2>
+          <img class="orn" src="/img/ornament.svg" width="260" height="28" alt="">
+          <p>Something not here? Ask in the Discord. Parents are welcome too.</p>
+        </header>
+        <div class="faq reveal">
           <details>
             <summary>Is anything mailed to me?</summary>
             <p>No. Everything here is digital. You get a picture, a screenshot or a change in the game. We never ask for your home address.</p>
@@ -149,11 +193,11 @@
           </details>
           <details>
             <summary>Can I get a refund?</summary>
-            <p>Yes. If something is wrong or you changed your mind before it is made, just ask on Discord and we will sort it out.</p>
+            <p>Yes. If something is wrong, or you change your mind before it's made, just ask on Discord and we'll sort it out.</p>
           </details>
           <details>
             <summary>I'm a parent. Can I talk to someone?</summary>
-            <p>Of course. Join the Discord and message the owner, or ask your child to pass on a message. We are happy to answer questions before anything is paid.</p>
+            <p>Of course. Join the Discord and message the owner, or ask your child to pass on a message. We're happy to answer questions before anything is paid.</p>
           </details>
           <details>
             <summary>What can I write on a sign?</summary>
@@ -161,8 +205,16 @@
           </details>
           <details>
             <summary>Do items give an advantage in the game?</summary>
-            <p>No. Everything here is just for fun. Nothing changes powers, items or rankings.</p>
+            <p>No. Everything here is just for fun. Nothing changes powers, items or rankings. Sorry.</p>
           </details>
+        </div>
+        <div class="idea reveal">
+          <img src="/img/mark-gold.svg" width="64" height="64" alt="" aria-hidden="true">
+          <div>
+            <h3>Got a better idea?</h3>
+            <p>Want something that isn't on the list? Ask in the Discord. If it's friendly and fits the server, we can probably make it.</p>
+          </div>
+          <a class="btn btn-ivory" href="https://discord.gg/Ws2W9pazNT" target="_blank" rel="noopener">Ask on Discord</a>
         </div>
       </div>
     </section>
@@ -171,8 +223,8 @@
   <footer class="footer">
     <div class="wrap footer-inner">
       <div>
-        <p class="footer-brand">Showdown SMP</p>
-        <p class="muted small">Not an official Minecraft product. Not approved by or associated with Mojang or Microsoft.</p>
+        <img src="/img/logo.svg" width="160" height="26" alt="Showdown SMP" loading="lazy">
+        <p class="small">Not an official Minecraft product. Not approved by or associated with Mojang or Microsoft.</p>
       </div>
       <div class="footer-links">
         <a href="https://discord.gg/Ws2W9pazNT" target="_blank" rel="noopener">Discord</a>
@@ -184,14 +236,17 @@
 
   <dialog id="order" class="modal" aria-labelledby="order-title">
     <div class="modal-card">
+      <span class="corner tl" aria-hidden="true"></span><span class="corner tr" aria-hidden="true"></span>
+      <span class="corner bl" aria-hidden="true"></span><span class="corner br" aria-hidden="true"></span>
       <button class="modal-close" type="button" data-close aria-label="Close">
-        <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 5l10 10M15 5L5 15" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 5l10 10M15 5L5 15" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
       </button>
 
       <form id="order-form" novalidate>
         <div class="modal-head">
-          <p class="eyebrow" id="order-price">$1 USD</p>
+          <p class="price-tag" id="order-price">$1 USD</p>
           <h2 id="order-title">Item</h2>
+          <img class="orn" src="/img/ornament.svg" width="200" height="22" alt="">
           <p class="muted">The owner will message you on Discord with how to pay. Nothing is charged here.</p>
         </div>
 
@@ -249,21 +304,21 @@
         <p class="form-error" id="form-error" role="alert" hidden></p>
 
         <div class="modal-actions">
-          <button class="btn btn-ghost" type="button" data-close>Cancel</button>
-          <button class="btn btn-primary" type="submit" id="submit-btn">Send to the owner</button>
+          <button class="btn btn-line" type="button" data-close>Cancel</button>
+          <button class="btn btn-navy" type="submit" id="submit-btn">Send to the owner</button>
         </div>
         <p class="fine">By sending this you agree to be messaged on Discord about your order.</p>
       </form>
 
       <div class="done" id="order-done" hidden>
-        <div class="done-icon" aria-hidden="true">
-          <svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
-        </div>
-        <h2 tabindex="-1" id="done-title">Sent. The owner will message you on Discord with how to pay.</h2>
-        <p class="muted">Your order number is <strong id="done-code">SD-00000</strong>. Make sure you are in the Showdown Discord so the message can reach you.</p>
+        <div class="seal" aria-hidden="true"><span>Sent</span></div>
+        <h2 tabindex="-1" id="done-title">Sent! The owner will message you on Discord with how to pay.</h2>
+        <img class="orn" src="/img/ornament.svg" width="200" height="22" alt="">
+        <p class="ticket">Order number <strong id="done-code">SD-00000</strong></p>
+        <p class="muted">Make sure you're in the Showdown Discord, or the message can't reach you.</p>
         <div class="modal-actions">
-          <button class="btn btn-ghost" type="button" data-close>Close</button>
-          <a class="btn btn-primary" href="https://discord.gg/Ws2W9pazNT" target="_blank" rel="noopener">Join the Discord</a>
+          <button class="btn btn-line" type="button" data-close>Close</button>
+          <a class="btn btn-navy" href="https://discord.gg/Ws2W9pazNT" target="_blank" rel="noopener">Join the Discord</a>
         </div>
       </div>
     </div>

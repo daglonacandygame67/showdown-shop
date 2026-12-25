@@ -3,3 +3,7 @@ node_modules/
 .env
 .env*.local
 dev/screens/
+
+.vercel
+.env*
+!.env.example

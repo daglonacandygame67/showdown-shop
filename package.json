@@ -1,0 +1,12 @@
+{
+  "name": "showdown-merch",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Showdown SMP digital extras shop. Static page plus one Vercel function that sends orders to Discord.",
+  "type": "module",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "dev": "node dev/server.js",
+    "test": "node dev/test-order.js"
+  }
+}
